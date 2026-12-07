@@ -1,0 +1,9 @@
+PASS  검사 1 README: 「넣으면」 문장 있음, 빈칸 표시 없음
+PASS  검사 2 데이터: data/clean.csv 552줄
+PASS  검사 3 코드 문법: .py 4개 검사, 문법 오류 없음
+PASS  검사 4 실행 증거: train_log.txt 보다 나중에 바뀐 파일 없음
+PASS  검사 5 틀린 사례: results/wrong_examples.csv 있음, 24줄
+PASS  검사 6 비밀키: 비밀키 형태의 줄 없음
+PASS  검사 7 개인정보: 개인정보 열 없음, 휴대폰 번호 형태 0칸, 이메일 형태 0칸
+PASS  검사 8 AI 기록: AI_LOG.md 빈칸 표시 없음
+FAIL 0개
